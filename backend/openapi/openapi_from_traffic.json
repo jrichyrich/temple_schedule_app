@@ -1,0 +1,1113 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "Temple Schedule API (From Traffic)",
+    "version": "1.0.0",
+    "description": "OpenAPI specification generated from captured web traffic."
+  },
+  "paths": {
+    "/api/appointmentTimeHold/delete/{id}/{uuid}/{flag}": {
+      "delete": {
+        "summary": "Generated from DELETE /api/appointmentTimeHold/delete/{id}/{uuid}/true",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "uuid",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "flag",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "boolean"
+            }
+          }
+        ]
+      }
+    },
+    "/api/appointments/temples/{templeId}/appointments/{appointmentId}": {
+      "delete": {
+        "summary": "Generated from DELETE /api/appointments/temples/{id}/appointments/{id}",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "templeId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "appointmentId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ]
+      }
+    },
+    "/api/appointments": {
+      "get": {
+        "summary": "Generated from GET /api/appointments",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/appointments/findExistingAppointments/{flag}/{flag}": {
+      "get": {
+        "summary": "Generated from GET /api/appointments/findExistingAppointments/true/false",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "flag",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "boolean"
+            }
+          },
+          {
+            "name": "flag",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "boolean"
+            }
+          }
+        ]
+      }
+    },
+    "/api/appointments/getAppointmentsForDate/{year}/{month}/{day}": {
+      "get": {
+        "summary": "Generated from GET /api/appointments/getAppointmentsForDate/2025/10/29",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "year",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "month",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "day",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ]
+      }
+    },
+    "/api/feedback/findAllQuestions": {
+      "get": {
+        "summary": "Generated from GET /api/feedback/findAllQuestions",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/feedback/userSubmittedFeedback": {
+      "get": {
+        "summary": "Generated from GET /api/feedback/userSubmittedFeedback",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/templeConfig/activeOnline/appointmentTypes/{templeId}": {
+      "get": {
+        "summary": "Generated from GET /api/templeConfig/activeOnline/appointmentTypes/{id}",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "templeId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ]
+      }
+    },
+    "/api/templeConfig/findAppointmentTypeOnlineSchedulingStatus/{templeId}": {
+      "get": {
+        "summary": "Generated from GET /api/templeConfig/findAppointmentTypeOnlineSchedulingStatus/{id}",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "templeId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ]
+      }
+    },
+    "/api/templeConfig/getProxyBaptismConfig/{templeId}": {
+      "get": {
+        "summary": "Generated from GET /api/templeConfig/getProxyBaptismConfig/{id}",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "templeId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ]
+      }
+    },
+    "/api/templeConfig/ordinanceConfig/{id}/LIVING_SEALING": {
+      "get": {
+        "summary": "Generated from GET /api/templeConfig/ordinanceConfig/{id}/LIVING_SEALING",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ]
+      }
+    },
+    "/api/templeConfig/ordinanceConfig/{id}/PROXY_BAPTISM": {
+      "get": {
+        "summary": "Generated from GET /api/templeConfig/ordinanceConfig/{id}/PROXY_BAPTISM",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ]
+      }
+    },
+    "/api/templeConfig/ordinanceConfig/{id}/PROXY_ENDOWMENT": {
+      "get": {
+        "summary": "Generated from GET /api/templeConfig/ordinanceConfig/{id}/PROXY_ENDOWMENT",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ]
+      }
+    },
+    "/api/templeConfig/ordinanceConfig/{id}/PROXY_INITIATORY": {
+      "get": {
+        "summary": "Generated from GET /api/templeConfig/ordinanceConfig/{id}/PROXY_INITIATORY",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ]
+      }
+    },
+    "/api/templeConfig/ordinanceConfig/{id}/PROXY_SEALING": {
+      "get": {
+        "summary": "Generated from GET /api/templeConfig/ordinanceConfig/{id}/PROXY_SEALING",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ]
+      }
+    },
+    "/api/templeInfo": {
+      "get": {
+        "summary": "Generated from GET /api/templeInfo",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/templeInfo/contacts/{templeId}": {
+      "get": {
+        "summary": "Generated from GET /api/templeInfo/contacts/{id}",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "templeId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ]
+      }
+    },
+    "/api/templeInfo/currentTempleTime": {
+      "get": {
+        "summary": "Generated from GET /api/templeInfo/currentTempleTime",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/templeInfo/currentTempleTime/{id}": {
+      "get": {
+        "summary": "Generated from GET /api/templeInfo/currentTempleTime/{id}",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ]
+      }
+    },
+    "/api/templeInfo/endowmentAvLanguages": {
+      "get": {
+        "summary": "Generated from GET /api/templeInfo/endowmentAvLanguages",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/templeInfo/getTempleTitanImage/{id}": {
+      "get": {
+        "summary": "Generated from GET /api/templeInfo/getTempleTitanImage/{id}",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ]
+      }
+    },
+    "/api/templeInfo/isGvsgEnabled": {
+      "get": {
+        "summary": "Generated from GET /api/templeInfo/isGvsgEnabled",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/templeInfo/messagingInfo/{id}": {
+      "get": {
+        "summary": "Generated from GET /api/templeInfo/messagingInfo/{id}",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ]
+      }
+    },
+    "/api/templeInfo/ordinanceCardsLanguages": {
+      "get": {
+        "summary": "Generated from GET /api/templeInfo/ordinanceCardsLanguages",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/templeInfo/patronHousingInfo": {
+      "get": {
+        "summary": "Generated from GET /api/templeInfo/patronHousingInfo",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/templeInfo/templeContact/{templeId}": {
+      "get": {
+        "summary": "Generated from GET /api/templeInfo/templeContact/{id}",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "templeId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ]
+      }
+    },
+    "/api/url/guestAppointmentUrl/{id}": {
+      "get": {
+        "summary": "Generated from GET /api/url/guestAppointmentUrl/{id}",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ]
+      }
+    },
+    "/api/url/shareAppointmentUrl/{id}/PROXY_ENDOWMENT/{id_1}": {
+      "get": {
+        "summary": "Generated from GET /api/url/shareAppointmentUrl/{id}/PROXY_ENDOWMENT/{id}",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "id_1",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ]
+      }
+    },
+    "/api/url/shareAppointmentUrl/{id}/PROXY_INITIATORY/{id_1}": {
+      "get": {
+        "summary": "Generated from GET /api/url/shareAppointmentUrl/{id}/PROXY_INITIATORY/{id}",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "id_1",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ]
+      }
+    },
+    "/api/url/shareAppointmentUrl/{id}/PROXY_SEALING/{id_1}": {
+      "get": {
+        "summary": "Generated from GET /api/url/shareAppointmentUrl/{id}/PROXY_SEALING/{id}",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "id_1",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ]
+      }
+    },
+    "/api/userInfo": {
+      "get": {
+        "summary": "Generated from GET /api/userInfo",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/userInfo/myTempleOrgId": {
+      "get": {
+        "summary": "Generated from GET /api/userInfo/myTempleOrgId",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/userInfo/preferredName": {
+      "get": {
+        "summary": "Generated from GET /api/userInfo/preferredName",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/userInfo/spouseHasEmail": {
+      "get": {
+        "summary": "Generated from GET /api/userInfo/spouseHasEmail",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/appointmentTimeHold/setHold": {
+      "post": {
+        "summary": "Generated from POST /api/appointmentTimeHold/setHold",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/appointments/save/{flag}": {
+      "post": {
+        "summary": "Generated from POST /api/appointments/save/false",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "flag",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "boolean"
+            }
+          }
+        ]
+      }
+    },
+    "/api/appointments/validate": {
+      "post": {
+        "summary": "Generated from POST /api/appointments/validate",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/templeSchedule/getSessionInfo": {
+      "post": {
+        "summary": "Generated from POST /api/templeSchedule/getSessionInfo",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/templeSchedule/getTempleMonthlySchedule": {
+      "post": {
+        "summary": "Generated from POST /api/templeSchedule/getTempleMonthlySchedule",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/url/appointmentInvitationDetails": {
+      "post": {
+        "summary": "Generated from POST /api/url/appointmentInvitationDetails",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/url/familysearch/PROXY_BAPTISM": {
+      "post": {
+        "summary": "Generated from POST /api/url/familysearch/PROXY_BAPTISM",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/url/familysearch/PROXY_ENDOWMENT": {
+      "post": {
+        "summary": "Generated from POST /api/url/familysearch/PROXY_ENDOWMENT",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/url/familysearch/PROXY_INITIATORY": {
+      "post": {
+        "summary": "Generated from POST /api/url/familysearch/PROXY_INITIATORY",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/url/familysearch/PROXY_SEALING": {
+      "post": {
+        "summary": "Generated from POST /api/url/familysearch/PROXY_SEALING",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/url/mailToLink": {
+      "post": {
+        "summary": "Generated from POST /api/url/mailToLink",
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "description": "Auto-generated schema"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

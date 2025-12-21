@@ -1,0 +1,6 @@
+# Confirmed Temple IDs from Captured Traffic
+
+- 4007811 (Payson Utah Temple)
+
+# Potential other IDs (from openapi.yaml context, verification needed)
+- 4007811 is the only one consistently used in API paths in the captured traffic.

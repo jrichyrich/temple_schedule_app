@@ -1,0 +1,1550 @@
+[
+  {
+    "id": 43202,
+    "name": "Aba Nigeria Temple"
+  },
+  {
+    "id": 4069710,
+    "name": "Abidjan Ivory Coast Temple"
+  },
+  {
+    "id": 4168035,
+    "name": "Abuja Nigeria Temple"
+  },
+  {
+    "id": 36549,
+    "name": "Accra Ghana Temple"
+  },
+  {
+    "id": 38298,
+    "name": "Adelaide Australia Temple"
+  },
+  {
+    "id": 4098472,
+    "name": "Alabang Philippines Temple"
+  },
+  {
+    "id": 36550,
+    "name": "Albuquerque New Mexico Temple"
+  },
+  {
+    "id": 36551,
+    "name": "Anchorage Alaska Temple"
+  },
+  {
+    "id": 4142974,
+    "name": "Antananarivo Madagascar Temple"
+  },
+  {
+    "id": 4119596,
+    "name": "Antofagasta Chile Temple"
+  },
+  {
+    "id": 28,
+    "name": "Apia Samoa Temple"
+  },
+  {
+    "id": 4017570,
+    "name": "Arequipa Peru Temple"
+  },
+  {
+    "id": 43204,
+    "name": "Asunci\u00f3n Paraguay Temple"
+  },
+  {
+    "id": 29,
+    "name": "Atlanta Georgia Temple"
+  },
+  {
+    "id": 4114417,
+    "name": "Auckland New Zealand Temple"
+  },
+  {
+    "id": 4148133,
+    "name": "Austin Texas Temple"
+  },
+  {
+    "id": 4124794,
+    "name": "Bacolod Philippines Temple"
+  },
+  {
+    "id": 4130710,
+    "name": "Bah\u00eda Blanca Argentina Temple"
+  },
+  {
+    "id": 4156616,
+    "name": "Bakersfield California Temple"
+  },
+  {
+    "id": 4069712,
+    "name": "Bangkok Thailand Temple"
+  },
+  {
+    "id": 4148122,
+    "name": "Barcelona Spain Temple"
+  },
+  {
+    "id": 4012420,
+    "name": "Barranquilla Colombia Temple"
+  },
+  {
+    "id": 36984,
+    "name": "Baton Rouge Louisiana Temple"
+  },
+  {
+    "id": 4138354,
+    "name": "Beira Mozambique Temple"
+  },
+  {
+    "id": 4138357,
+    "name": "Belo Horizonte Brazil Temple"
+  },
+  {
+    "id": 4086055,
+    "name": "Bel\u00e9m Brazil Temple"
+  },
+  {
+    "id": 4108671,
+    "name": "Bengaluru India Temple"
+  },
+  {
+    "id": 4130714,
+    "name": "Benin City Nigeria Temple"
+  },
+  {
+    "id": 4124793,
+    "name": "Bentonville Arkansas Temple"
+  },
+  {
+    "id": 52,
+    "name": "Bern Switzerland Temple"
+  },
+  {
+    "id": 58,
+    "name": "Billings Montana Temple"
+  },
+  {
+    "id": 36985,
+    "name": "Birmingham Alabama Temple"
+  },
+  {
+    "id": 4148123,
+    "name": "Birmingham England Temple"
+  },
+  {
+    "id": 36552,
+    "name": "Bismarck North Dakota Temple"
+  },
+  {
+    "id": 31,
+    "name": "Bogot\u00e1 Colombia Temple"
+  },
+  {
+    "id": 23,
+    "name": "Boise Idaho Temple"
+  },
+  {
+    "id": 17,
+    "name": "Boston Massachusetts Temple"
+  },
+  {
+    "id": 32,
+    "name": "Bountiful Utah Temple"
+  },
+  {
+    "id": 4098471,
+    "name": "Bras\u00edlia Brazil Temple"
+  },
+  {
+    "id": 4148121,
+    "name": "Brazzaville Republic of the Congo Temple"
+  },
+  {
+    "id": 4007349,
+    "name": "Brigham City Utah Temple"
+  },
+  {
+    "id": 4163873,
+    "name": "Brisbane Australia South Temple"
+  },
+  {
+    "id": 36553,
+    "name": "Brisbane Australia Temple"
+  },
+  {
+    "id": 4138351,
+    "name": "Brussels Belgium Temple"
+  },
+  {
+    "id": 4119597,
+    "name": "Budapest Hungary Temple"
+  },
+  {
+    "id": 30,
+    "name": "Buenos Aires Argentina Temple"
+  },
+  {
+    "id": 4153308,
+    "name": "Buenos Aires City Center Argentina Temple"
+  },
+  {
+    "id": 4138365,
+    "name": "Burley Idaho Temple"
+  },
+  {
+    "id": 4153303,
+    "name": "Busan Korea Temple"
+  },
+  {
+    "id": 4108673,
+    "name": "Cagayan de Oro Philippines Temple"
+  },
+  {
+    "id": 4160392,
+    "name": "Calabar Nigeria Temple"
+  },
+  {
+    "id": 4171151,
+    "name": "Caldwell Idaho Temple"
+  },
+  {
+    "id": 4005411,
+    "name": "Calgary Alberta Temple"
+  },
+  {
+    "id": 4138358,
+    "name": "Cali Colombia Temple"
+  },
+  {
+    "id": 36554,
+    "name": "Campinas Brazil Temple"
+  },
+  {
+    "id": 4171157,
+    "name": "Campo Grande Brazil Temple"
+  },
+  {
+    "id": 4160386,
+    "name": "Canc\u00fan Mexico Temple"
+  },
+  {
+    "id": 4160393,
+    "name": "Cape Coast Ghana Temple"
+  },
+  {
+    "id": 4138355,
+    "name": "Cape Town South Africa Temple"
+  },
+  {
+    "id": 68,
+    "name": "Caracas Venezuela Temple"
+  },
+  {
+    "id": 21,
+    "name": "Cardston Alberta Temple"
+  },
+  {
+    "id": 4138362,
+    "name": "Casper Wyoming Temple"
+  },
+  {
+    "id": 77199,
+    "name": "Cebu City Philippines Temple"
+  },
+  {
+    "id": 4028590,
+    "name": "Cedar City Utah Temple"
+  },
+  {
+    "id": 4156619,
+    "name": "Charlotte North Carolina Temple"
+  },
+  {
+    "id": 24,
+    "name": "Chicago Illinois Temple"
+  },
+  {
+    "id": 4153307,
+    "name": "Chiclayo Peru Temple"
+  },
+  {
+    "id": 4163867,
+    "name": "Chihuahua Mexico Temple"
+  },
+  {
+    "id": 4171155,
+    "name": "Chorrillos Peru Temple"
+  },
+  {
+    "id": 4163879,
+    "name": "Cincinnati Ohio Temple"
+  },
+  {
+    "id": 36555,
+    "name": "Ciudad Ju\u00e1rez Mexico Temple"
+  },
+  {
+    "id": 4129530,
+    "name": "Classified"
+  },
+  {
+    "id": 4148131,
+    "name": "Cleveland Ohio Temple"
+  },
+  {
+    "id": 4124796,
+    "name": "Cob\u00e1n Guatemala Temple"
+  },
+  {
+    "id": 56,
+    "name": "Cochabamba Bolivia Temple"
+  },
+  {
+    "id": 4142980,
+    "name": "Cody Wyoming Temple"
+  },
+  {
+    "id": 4168038,
+    "name": "Coeur d'Alene Idaho Temple"
+  },
+  {
+    "id": 36556,
+    "name": "Colonia Ju\u00e1rez Chihuahua Mexico Temple"
+  },
+  {
+    "id": 4160398,
+    "name": "Colorado Springs Colorado Temple"
+  },
+  {
+    "id": 43207,
+    "name": "Columbia River Washington Temple"
+  },
+  {
+    "id": 36987,
+    "name": "Columbia South Carolina Temple"
+  },
+  {
+    "id": 36557,
+    "name": "Columbus Ohio Temple"
+  },
+  {
+    "id": 4007347,
+    "name": "Concepci\u00f3n Chile Temple"
+  },
+  {
+    "id": 38397,
+    "name": "Copenhagen Denmark Temple"
+  },
+  {
+    "id": 4153317,
+    "name": "Cuernavaca Mexico Temple"
+  },
+  {
+    "id": 4142975,
+    "name": "Culiac\u00e1n Mexico Temple"
+  },
+  {
+    "id": 69206,
+    "name": "Curitiba Brazil Temple"
+  },
+  {
+    "id": 4148124,
+    "name": "Cusco Peru Temple"
+  },
+  {
+    "id": 4005412,
+    "name": "C\u00f3rdoba Argentina Temple"
+  },
+  {
+    "id": 33,
+    "name": "Dallas Texas Temple"
+  },
+  {
+    "id": 4114419,
+    "name": "Davao Philippines Temple"
+  },
+  {
+    "id": 25,
+    "name": "Denver Colorado Temple"
+  },
+  {
+    "id": 4163878,
+    "name": "Des Moines Iowa Temple"
+  },
+  {
+    "id": 4119593,
+    "name": "Deseret Peak Utah Temple"
+  },
+  {
+    "id": 36583,
+    "name": "Detroit Michigan Temple"
+  },
+  {
+    "id": 75530,
+    "name": "Draper Utah Temple"
+  },
+  {
+    "id": 4130715,
+    "name": "Dubai United Arab Emirates Temple"
+  },
+  {
+    "id": 4168028,
+    "name": "Dublin Ireland Temple"
+  },
+  {
+    "id": 4012419,
+    "name": "Durban South Africa Temple"
+  },
+  {
+    "id": 4163872,
+    "name": "Edinburgh Scotland Temple"
+  },
+  {
+    "id": 36558,
+    "name": "Edmonton Alberta Temple"
+  },
+  {
+    "id": 4153306,
+    "name": "Eket Nigeria Temple"
+  },
+  {
+    "id": 4168039,
+    "name": "El Paso Texas Temple"
+  },
+  {
+    "id": 4138367,
+    "name": "Elko Nevada Temple"
+  },
+  {
+    "id": 34,
+    "name": "Endowment House"
+  },
+  {
+    "id": 4138990,
+    "name": "Ephraim Utah Temple"
+  },
+  {
+    "id": 4160402,
+    "name": "Fairbanks Alaska Temple"
+  },
+  {
+    "id": 4153314,
+    "name": "Fairview Texas Temple"
+  },
+  {
+    "id": 4138364,
+    "name": "Farmington New Mexico Temple"
+  },
+  {
+    "id": 4114412,
+    "name": "Feather River California Temple"
+  },
+  {
+    "id": 4171152,
+    "name": "Flagstaff Arizona Temple"
+  },
+  {
+    "id": 4163870,
+    "name": "Florianopolis Brazil Temple"
+  },
+  {
+    "id": 4010939,
+    "name": "Fort Collins Colorado Temple"
+  },
+  {
+    "id": 4007348,
+    "name": "Fort Lauderdale Florida Temple"
+  },
+  {
+    "id": 4142979,
+    "name": "Fort Worth Texas Temple"
+  },
+  {
+    "id": 4007351,
+    "name": "Fortaleza Brazil Temple"
+  },
+  {
+    "id": 26,
+    "name": "Frankfurt Germany Temple"
+  },
+  {
+    "id": 4124790,
+    "name": "Freetown Sierra Leone Temple"
+  },
+  {
+    "id": 35,
+    "name": "Freiberg Germany Temple"
+  },
+  {
+    "id": 37354,
+    "name": "Fresno California Temple"
+  },
+  {
+    "id": 36559,
+    "name": "Fukuoka Japan Temple"
+  },
+  {
+    "id": 4004671,
+    "name": "Gilbert Arizona Temple"
+  },
+  {
+    "id": 4160390,
+    "name": "Goi\u00e2nia Brazil Temple"
+  },
+  {
+    "id": 4138363,
+    "name": "Grand Junction Colorado Temple"
+  },
+  {
+    "id": 4153313,
+    "name": "Grand Rapids Michigan Temple"
+  },
+  {
+    "id": 4171164,
+    "name": "Greenville South Carolina Temple"
+  },
+  {
+    "id": 38682,
+    "name": "Guadalajara Mexico Temple"
+  },
+  {
+    "id": 36,
+    "name": "Guatemala City Guatemala Temple"
+  },
+  {
+    "id": 37,
+    "name": "Guayaquil Ecuador Temple"
+  },
+  {
+    "id": 36560,
+    "name": "Halifax Nova Scotia Temple"
+  },
+  {
+    "id": 4156613,
+    "name": "Hamburg Germany Temple"
+  },
+  {
+    "id": 45,
+    "name": "Hamilton New Zealand Temple"
+  },
+  {
+    "id": 4086053,
+    "name": "Harare Zimbabwe Temple"
+  },
+  {
+    "id": 4156620,
+    "name": "Harrisburg Pennsylvania Temple"
+  },
+  {
+    "id": 4009692,
+    "name": "Hartford Connecticut Temple"
+  },
+  {
+    "id": 4142982,
+    "name": "Heber Valley Utah Temple"
+  },
+  {
+    "id": 4138361,
+    "name": "Helena Montana Temple"
+  },
+  {
+    "id": 43203,
+    "name": "Helsinki Finland Temple"
+  },
+  {
+    "id": 36561,
+    "name": "Hermosillo Sonora Mexico Temple"
+  },
+  {
+    "id": 55,
+    "name": "Hong Kong China Temple"
+  },
+  {
+    "id": 4163874,
+    "name": "Honolulu Hawaii Temple"
+  },
+  {
+    "id": 4163877,
+    "name": "Houston Texas South Temple"
+  },
+  {
+    "id": 36562,
+    "name": "Houston Texas Temple"
+  },
+  {
+    "id": 4160388,
+    "name": "Huancayo Peru Temple"
+  },
+  {
+    "id": 4153311,
+    "name": "Huehuetenango Guatemala Temple"
+  },
+  {
+    "id": 4168040,
+    "name": "Huntsville Alabama Temple"
+  },
+  {
+    "id": 38,
+    "name": "Idaho Falls Idaho Temple"
+  },
+  {
+    "id": 4156611,
+    "name": "Iloilo Philippines Temple"
+  },
+  {
+    "id": 4009690,
+    "name": "Indianapolis Indiana Temple"
+  },
+  {
+    "id": 4156607,
+    "name": "Iquitos Peru Temple"
+  },
+  {
+    "id": 4153312,
+    "name": "Jacksonville Florida Temple"
+  },
+  {
+    "id": 4156612,
+    "name": "Jakarta Indonesia Temple"
+  },
+  {
+    "id": 2,
+    "name": "Johannesburg South Africa Temple"
+  },
+  {
+    "id": 39,
+    "name": "Jordan River Utah Temple"
+  },
+  {
+    "id": 4160391,
+    "name": "Jo\u00e3o Pessoa Brazil Temple"
+  },
+  {
+    "id": 4168029,
+    "name": "Juchit\u00e1n de Zaragoza Mexico Temple"
+  },
+  {
+    "id": 4160401,
+    "name": "Kahului Hawaii Temple"
+  },
+  {
+    "id": 4168036,
+    "name": "Kampala Uganda Temple"
+  },
+  {
+    "id": 4142973,
+    "name": "Kananga Democratic Republic of the Congo Temple"
+  },
+  {
+    "id": 4005413,
+    "name": "Kansas City Missouri Temple"
+  },
+  {
+    "id": 4142970,
+    "name": "Kaohsiung Taiwan Temple"
+  },
+  {
+    "id": 4012418,
+    "name": "Kinshasa Democratic Republic of the Congo Temple"
+  },
+  {
+    "id": 4148130,
+    "name": "Knoxville Tennessee Temple"
+  },
+  {
+    "id": 36564,
+    "name": "Kona Hawaii Temple"
+  },
+  {
+    "id": 4138353,
+    "name": "Kumasi Ghana Temple"
+  },
+  {
+    "id": 36563,
+    "name": "Kyiv Ukraine Temple"
+  },
+  {
+    "id": 4142977,
+    "name": "La Paz Bolivia Temple"
+  },
+  {
+    "id": 4114418,
+    "name": "Lagos Nigeria Temple"
+  },
+  {
+    "id": 1,
+    "name": "Laie Hawaii Temple"
+  },
+  {
+    "id": 4160396,
+    "name": "Laoag Philippines Temple"
+  },
+  {
+    "id": 4,
+    "name": "Las Vegas Nevada Temple"
+  },
+  {
+    "id": 4108674,
+    "name": "Layton Utah Temple"
+  },
+  {
+    "id": 4163880,
+    "name": "Lehi Utah Temple"
+  },
+  {
+    "id": 4156614,
+    "name": "Lethbridge Alberta Temple"
+  },
+  {
+    "id": 4086056,
+    "name": "Lima Peru Los Olivos Temple"
+  },
+  {
+    "id": 42,
+    "name": "Lima Peru Temple"
+  },
+  {
+    "id": 4134472,
+    "name": "Lindon Utah Temple"
+  },
+  {
+    "id": 4009689,
+    "name": "Lisbon Portugal Temple"
+  },
+  {
+    "id": 4171162,
+    "name": "Liverpool Australia Temple"
+  },
+  {
+    "id": 3,
+    "name": "Logan Utah Temple"
+  },
+  {
+    "id": 41,
+    "name": "London England Temple"
+  },
+  {
+    "id": 4153309,
+    "name": "Londrina Brazil Temple"
+  },
+  {
+    "id": 4153315,
+    "name": "Lone Mountain Nevada Temple"
+  },
+  {
+    "id": 40,
+    "name": "Los Angeles California Temple"
+  },
+  {
+    "id": 38376,
+    "name": "Louisville Kentucky Temple"
+  },
+  {
+    "id": 4160394,
+    "name": "Luanda Angola Temple"
+  },
+  {
+    "id": 43205,
+    "name": "Lubbock Texas Temple"
+  },
+  {
+    "id": 4130712,
+    "name": "Lubumbashi Democratic Republic of the Congo Temple"
+  },
+  {
+    "id": 4148125,
+    "name": "Macei\u00f3 Brazil Temple"
+  },
+  {
+    "id": 27,
+    "name": "Madrid Spain Temple"
+  },
+  {
+    "id": 4108672,
+    "name": "Managua Nicaragua Temple"
+  },
+  {
+    "id": 79543,
+    "name": "Manaus Brazil Temple"
+  },
+  {
+    "id": 69208,
+    "name": "Manhattan New York Temple"
+  },
+  {
+    "id": 59,
+    "name": "Manila Philippines Temple"
+  },
+  {
+    "id": 43,
+    "name": "Manti Utah Temple"
+  },
+  {
+    "id": 4168037,
+    "name": "Maputo Mozambique Temple"
+  },
+  {
+    "id": 4163869,
+    "name": "Maracaibo Venezuela Temple"
+  },
+  {
+    "id": 4160395,
+    "name": "Mbuji-Mayi Democratic Republic of the Congo Temple"
+  },
+  {
+    "id": 4124795,
+    "name": "McAllen Texas Temple"
+  },
+  {
+    "id": 4168031,
+    "name": "Medell\u00edn Colombia Temple"
+  },
+  {
+    "id": 38377,
+    "name": "Medford Oregon Temple"
+  },
+  {
+    "id": 36986,
+    "name": "Melbourne Australia Temple"
+  },
+  {
+    "id": 36988,
+    "name": "Memphis Tennessee Temple"
+  },
+  {
+    "id": 4114410,
+    "name": "Mendoza Argentina Temple"
+  },
+  {
+    "id": 4010938,
+    "name": "Meridian Idaho Temple"
+  },
+  {
+    "id": 22,
+    "name": "Mesa Arizona Temple"
+  },
+  {
+    "id": 4148128,
+    "name": "Mexico City Benem\u00e9rito Mexico Temple"
+  },
+  {
+    "id": 5,
+    "name": "Mexico City Mexico Temple"
+  },
+  {
+    "id": 4168034,
+    "name": "Milan Italy Temple"
+  },
+  {
+    "id": 4168041,
+    "name": "Milwaukee Wisconsin Temple"
+  },
+  {
+    "id": 4134473,
+    "name": "Miraflores Guatemala City Guatemala Temple"
+  },
+  {
+    "id": 4148134,
+    "name": "Missoula Montana Temple"
+  },
+  {
+    "id": 4148136,
+    "name": "Modesto California Temple"
+  },
+  {
+    "id": 4142972,
+    "name": "Monrovia Liberia Temple"
+  },
+  {
+    "id": 60,
+    "name": "Monterrey Mexico Temple"
+  },
+  {
+    "id": 36989,
+    "name": "Montevideo Uruguay Temple"
+  },
+  {
+    "id": 36462,
+    "name": "Monticello Utah Temple"
+  },
+  {
+    "id": 4148135,
+    "name": "Montpelier Idaho Temple"
+  },
+  {
+    "id": 36565,
+    "name": "Montreal Quebec Temple"
+  },
+  {
+    "id": 4143710,
+    "name": "Moscow Administration Center"
+  },
+  {
+    "id": 4119594,
+    "name": "Moses Lake Washington Temple"
+  },
+  {
+    "id": 18,
+    "name": "Mount Timpanogos Utah Temple"
+  },
+  {
+    "id": 36916,
+    "name": "M\u00e9rida Mexico Temple"
+  },
+  {
+    "id": 4153304,
+    "name": "Naga Philippines Temple"
+  },
+  {
+    "id": 4098473,
+    "name": "Nairobi Kenya Temple"
+  },
+  {
+    "id": 13,
+    "name": "Nashville Tennessee Temple"
+  },
+  {
+    "id": 4156609,
+    "name": "Natal Brazil Temple"
+  },
+  {
+    "id": 4098790,
+    "name": "Nauvoo (Historical)"
+  },
+  {
+    "id": 44,
+    "name": "Nauvoo Illinois Temple"
+  },
+  {
+    "id": 4119592,
+    "name": "Neiafu Tonga Temple"
+  },
+  {
+    "id": 45903,
+    "name": "Newport Beach California Temple"
+  },
+  {
+    "id": 4171165,
+    "name": "Norfolk Virginia Temple"
+  },
+  {
+    "id": 4171161,
+    "name": "Noum\u00e9a New Caledonia Temple"
+  },
+  {
+    "id": 12,
+    "name": "Nuku'alofa Tonga Temple"
+  },
+  {
+    "id": 46,
+    "name": "Oakland California Temple"
+  },
+  {
+    "id": 37835,
+    "name": "Oaxaca Mexico Temple"
+  },
+  {
+    "id": 6,
+    "name": "Ogden Utah Temple"
+  },
+  {
+    "id": 4119591,
+    "name": "Okinawa Japan Temple"
+  },
+  {
+    "id": 38378,
+    "name": "Oklahoma City Oklahoma Temple"
+  },
+  {
+    "id": 77200,
+    "name": "Oquirrh Mountain Utah Temple"
+  },
+  {
+    "id": 4124791,
+    "name": "Orem Utah Temple"
+  },
+  {
+    "id": 7,
+    "name": "Orlando Florida Temple"
+  },
+  {
+    "id": 4160397,
+    "name": "Osaka Japan Temple"
+  },
+  {
+    "id": 4138350,
+    "name": "Oslo Norway Temple"
+  },
+  {
+    "id": 4153318,
+    "name": "Pachuca Mexico Temple"
+  },
+  {
+    "id": 4119590,
+    "name": "Pago Pago American Samoa Temple"
+  },
+  {
+    "id": 37774,
+    "name": "Palmyra New York Temple"
+  },
+  {
+    "id": 69207,
+    "name": "Panama City Panama Temple"
+  },
+  {
+    "id": 14,
+    "name": "Papeete Tahiti Temple"
+  },
+  {
+    "id": 4012417,
+    "name": "Paris France Temple"
+  },
+  {
+    "id": 4007811,
+    "name": "Payson Utah Temple"
+  },
+  {
+    "id": 40203,
+    "name": "Perth Australia Temple"
+  },
+  {
+    "id": 4005414,
+    "name": "Philadelphia Pennsylvania Temple"
+  },
+  {
+    "id": 4114413,
+    "name": "Phnom Penh Cambodia Temple"
+  },
+  {
+    "id": 4004672,
+    "name": "Phoenix Arizona Temple"
+  },
+  {
+    "id": 4130713,
+    "name": "Pittsburgh Pennsylvania Temple"
+  },
+  {
+    "id": 4160387,
+    "name": "Piura Peru Temple"
+  },
+  {
+    "id": 4098474,
+    "name": "Pocatello Idaho Temple"
+  },
+  {
+    "id": 4124792,
+    "name": "Port Moresby Papua New Guinea Temple"
+  },
+  {
+    "id": 4134471,
+    "name": "Port Vila Vanuatu Temple"
+  },
+  {
+    "id": 4069711,
+    "name": "Port-au-Prince Haiti Temple"
+  },
+  {
+    "id": 63,
+    "name": "Portland Oregon Temple"
+  },
+  {
+    "id": 36566,
+    "name": "Porto Alegre Brazil Temple"
+  },
+  {
+    "id": 4171158,
+    "name": "Porto Portugal Temple"
+  },
+  {
+    "id": 4114414,
+    "name": "Praia Cape Verde Temple"
+  },
+  {
+    "id": 47,
+    "name": "President's Office"
+  },
+  {
+    "id": 19,
+    "name": "Preston England Temple"
+  },
+  {
+    "id": 4168043,
+    "name": "Price Utah Temple"
+  },
+  {
+    "id": 4012416,
+    "name": "Provo City Center Temple"
+  },
+  {
+    "id": 8,
+    "name": "Provo Utah Rock Canyon Temple"
+  },
+  {
+    "id": 4114416,
+    "name": "Puebla Mexico Temple"
+  },
+  {
+    "id": 4168033,
+    "name": "Puerto Montt Chile Temple"
+  },
+  {
+    "id": 4168027,
+    "name": "Queen Creek Arizona Temple"
+  },
+  {
+    "id": 4138359,
+    "name": "Quer\u00e9taro Mexico Temple"
+  },
+  {
+    "id": 78698,
+    "name": "Quetzaltenango Guatemala Temple"
+  },
+  {
+    "id": 4086054,
+    "name": "Quito Ecuador Temple"
+  },
+  {
+    "id": 36603,
+    "name": "Raleigh North Carolina Temple"
+  },
+  {
+    "id": 4171163,
+    "name": "Rapid City South Dakota Temple"
+  },
+  {
+    "id": 57,
+    "name": "Recife Brazil Temple"
+  },
+  {
+    "id": 4114421,
+    "name": "Red Cliffs Utah Temple"
+  },
+  {
+    "id": 45902,
+    "name": "Redlands California Temple"
+  },
+  {
+    "id": 36567,
+    "name": "Regina Saskatchewan Temple"
+  },
+  {
+    "id": 38681,
+    "name": "Reno Nevada Temple"
+  },
+  {
+    "id": 4156606,
+    "name": "Retalhuleu Guatemala Temple"
+  },
+  {
+    "id": 72126,
+    "name": "Rexburg Idaho Temple"
+  },
+  {
+    "id": 4171154,
+    "name": "Reynosa Mexico Temple"
+  },
+  {
+    "id": 4153310,
+    "name": "Ribeir\u00e3o Pr\u00eato Brazil Temple"
+  },
+  {
+    "id": 4108675,
+    "name": "Richmond Virginia Temple"
+  },
+  {
+    "id": 4028611,
+    "name": "Rio de Janeiro Brazil Temple"
+  },
+  {
+    "id": 4171156,
+    "name": "Rivera Uruguay Temple"
+  },
+  {
+    "id": 4160400,
+    "name": "Roanoke Virginia Temple"
+  },
+  {
+    "id": 4005415,
+    "name": "Rome Italy Temple"
+  },
+  {
+    "id": 4163871,
+    "name": "Rosario Argentina Temple"
+  },
+  {
+    "id": 4108676,
+    "name": "Russia Temple"
+  },
+  {
+    "id": 45901,
+    "name": "Sacramento California Temple"
+  },
+  {
+    "id": 49,
+    "name": "Salt Lake Temple"
+  },
+  {
+    "id": 4108670,
+    "name": "Salta Argentina Temple"
+  },
+  {
+    "id": 4114411,
+    "name": "Salvador Brazil Temple"
+  },
+  {
+    "id": 46179,
+    "name": "San Antonio Texas Temple"
+  },
+  {
+    "id": 64,
+    "name": "San Diego California Temple"
+  },
+  {
+    "id": 4156615,
+    "name": "San Jose California Temple"
+  },
+  {
+    "id": 4171160,
+    "name": "San Jose del Monte Philippines Temple"
+  },
+  {
+    "id": 38398,
+    "name": "San Jos\u00e9 Costa Rica Temple"
+  },
+  {
+    "id": 4114420,
+    "name": "San Juan Puerto Rico Temple"
+  },
+  {
+    "id": 4148127,
+    "name": "San Luis Potos\u00ed Mexico Temple"
+  },
+  {
+    "id": 4119595,
+    "name": "San Pedro Sula Honduras Temple"
+  },
+  {
+    "id": 4004669,
+    "name": "San Salvador El Salvador Temple"
+  },
+  {
+    "id": 4168030,
+    "name": "Santa Ana El Salvador Temple"
+  },
+  {
+    "id": 4134475,
+    "name": "Santa Cruz Bolivia Temple"
+  },
+  {
+    "id": 50,
+    "name": "Santiago Chile Temple"
+  },
+  {
+    "id": 4168032,
+    "name": "Santiago Dominican Republic Temple"
+  },
+  {
+    "id": 4153305,
+    "name": "Santiago Philippines Temple"
+  },
+  {
+    "id": 4142978,
+    "name": "Santiago West Chile Temple"
+  },
+  {
+    "id": 65,
+    "name": "Santo Domingo Dominican Republic Temple"
+  },
+  {
+    "id": 4148126,
+    "name": "Santos Brazil Temple"
+  },
+  {
+    "id": 4007350,
+    "name": "Sapporo Japan Temple"
+  },
+  {
+    "id": 4098475,
+    "name": "Saratoga Springs Utah Temple"
+  },
+  {
+    "id": 4160385,
+    "name": "Savai'i Samoa Temple"
+  },
+  {
+    "id": 48,
+    "name": "Seattle Washington Temple"
+  },
+  {
+    "id": 51,
+    "name": "Seoul Korea Temple"
+  },
+  {
+    "id": 4130716,
+    "name": "Shanghai People\u2019s Republic of China Temple"
+  },
+  {
+    "id": 4138356,
+    "name": "Singapore Temple"
+  },
+  {
+    "id": 4138369,
+    "name": "Smithfield Utah Temple"
+  },
+  {
+    "id": 43206,
+    "name": "Snowflake Arizona Temple"
+  },
+  {
+    "id": 4171153,
+    "name": "Spanish Fork Utah Temple"
+  },
+  {
+    "id": 36582,
+    "name": "Spokane Washington Temple"
+  },
+  {
+    "id": 4156617,
+    "name": "Springfield Missouri Temple"
+  },
+  {
+    "id": 10,
+    "name": "St. George Utah Temple"
+  },
+  {
+    "id": 20,
+    "name": "St. Louis Missouri Temple"
+  },
+  {
+    "id": 36568,
+    "name": "St. Paul Minnesota Temple"
+  },
+  {
+    "id": 4012421,
+    "name": "Star Valley Wyoming Temple"
+  },
+  {
+    "id": 66,
+    "name": "Stockholm Sweden Temple"
+  },
+  {
+    "id": 4168042,
+    "name": "Summit New Jersey Temple"
+  },
+  {
+    "id": 36569,
+    "name": "Suva Fiji Temple"
+  },
+  {
+    "id": 9,
+    "name": "Sydney Australia Temple"
+  },
+  {
+    "id": 4130690,
+    "name": "Syracuse Utah Temple"
+  },
+  {
+    "id": 11,
+    "name": "S\u00e3o Paulo Brazil Temple"
+  },
+  {
+    "id": 4134474,
+    "name": "S\u00e3o Paulo East Brazil Temple"
+  },
+  {
+    "id": 4142971,
+    "name": "Tacloban City Philippines Temple"
+  },
+  {
+    "id": 4153316,
+    "name": "Tacoma Washington Temple"
+  },
+  {
+    "id": 53,
+    "name": "Taipei Taiwan Temple"
+  },
+  {
+    "id": 4130711,
+    "name": "Tallahassee Florida Temple"
+  },
+  {
+    "id": 4148129,
+    "name": "Tampa Florida Temple"
+  },
+  {
+    "id": 36570,
+    "name": "Tampico Mexico Temple"
+  },
+  {
+    "id": 4134470,
+    "name": "Tarawa Kiribati Temple"
+  },
+  {
+    "id": 4124797,
+    "name": "Taylorsville Utah Temple"
+  },
+  {
+    "id": 77556,
+    "name": "Tegucigalpa Honduras Temple"
+  },
+  {
+    "id": 4156608,
+    "name": "Teresina Brazil Temple"
+  },
+  {
+    "id": 4142981,
+    "name": "Teton River Idaho Temple"
+  },
+  {
+    "id": 4004670,
+    "name": "The Gila Valley Arizona Temple"
+  },
+  {
+    "id": 40705,
+    "name": "The Hague Netherlands Temple"
+  },
+  {
+    "id": 4009693,
+    "name": "Tijuana Mexico Temple"
+  },
+  {
+    "id": 15,
+    "name": "Tokyo Japan Temple"
+  },
+  {
+    "id": 4153319,
+    "name": "Toluca Mexico Temple"
+  },
+  {
+    "id": 67,
+    "name": "Toronto Ontario Temple"
+  },
+  {
+    "id": 4138360,
+    "name": "Torre\u00f3n Mexico Temple"
+  },
+  {
+    "id": 4005658,
+    "name": "Trujillo Peru Temple"
+  },
+  {
+    "id": 4017571,
+    "name": "Tucson Arizona Temple"
+  },
+  {
+    "id": 4156610,
+    "name": "Tuguegarao City Philippines Temple"
+  },
+  {
+    "id": 4153320,
+    "name": "Tula Mexico Temple"
+  },
+  {
+    "id": 4160399,
+    "name": "Tulsa Oklahoma Temple"
+  },
+  {
+    "id": 37916,
+    "name": "Tuxtla Guti\u00e9rrez Mexico Temple"
+  },
+  {
+    "id": 75531,
+    "name": "Twin Falls Idaho Temple"
+  },
+  {
+    "id": 4160404,
+    "name": "Ulaanbaatar Mongolia Temple"
+  },
+  {
+    "id": 4009691,
+    "name": "Urdaneta Philippines Temple"
+  },
+  {
+    "id": 4163868,
+    "name": "Uturoa French Polynesia Temple"
+  },
+  {
+    "id": 4171159,
+    "name": "Uyo Nigeria Temple"
+  },
+  {
+    "id": 4007091,
+    "name": "Vancouver British Columbia Temple"
+  },
+  {
+    "id": 4160403,
+    "name": "Vancouver Washington Temple"
+  },
+  {
+    "id": 38680,
+    "name": "Veracruz Mexico Temple"
+  },
+  {
+    "id": 16,
+    "name": "Vernal Utah Temple"
+  },
+  {
+    "id": 4163875,
+    "name": "Victoria British Columbia Temple"
+  },
+  {
+    "id": 4138352,
+    "name": "Vienna Austria Temple"
+  },
+  {
+    "id": 36991,
+    "name": "Villahermosa Mexico Temple"
+  },
+  {
+    "id": 4142976,
+    "name": "Vit\u00f3ria Brazil Temple"
+  },
+  {
+    "id": 4160389,
+    "name": "Vi\u00f1a del Mar Chile Temple"
+  },
+  {
+    "id": 54,
+    "name": "Washington D.C. Temple"
+  },
+  {
+    "id": 4148120,
+    "name": "Wellington New Zealand Temple"
+  },
+  {
+    "id": 4163881,
+    "name": "West Jordan Utah Temple"
+  },
+  {
+    "id": 4148132,
+    "name": "Wichita Kansas Temple"
+  },
+  {
+    "id": 4138366,
+    "name": "Willamette Valley Oregon Temple"
+  },
+  {
+    "id": 4156618,
+    "name": "Winchester Virginia Temple"
+  },
+  {
+    "id": 4010937,
+    "name": "Winnipeg Manitoba Temple"
+  },
+  {
+    "id": 40202,
+    "name": "Winter Quarters Nebraska Temple"
+  },
+  {
+    "id": 4114415,
+    "name": "Yigo Guam Temple"
+  },
+  {
+    "id": 4138368,
+    "name": "Yorba Linda California Temple"
+  },
+  {
+    "id": 4163876,
+    "name": "Yuma Arizona Temple"
+  }
+]

@@ -1,0 +1,1 @@
+This folder contained raw captured traffic with sensitive personal data (names, MRNs, emails, phone numbers). To avoid storing PII, the raw XML has been removed. A sanitized summary of API calls is available in `traffic_summary.txt` (method, path, and status only).
