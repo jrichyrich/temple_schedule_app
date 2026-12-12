@@ -1,4 +1,4 @@
-from fastapi import FastAPI, HTTPException, Query, Depends
+from fastapi import FastAPI, HTTPException
 from typing import List
 import json
 import os
@@ -7,11 +7,9 @@ from contextlib import asynccontextmanager
 from .client import TempleClient
 from .models import Temple, Session, AppointmentType
 
-app = FastAPI(title="Temple Schedule API")
-
 # Global dependencies
 TEMPLES_DB: List[Temple] = []
-CLIENT: TempleClient = None
+CLIENT: TempleClient | None = None
 
 def load_temples():
     global TEMPLES_DB
@@ -19,7 +17,10 @@ def load_temples():
     if os.path.exists(file_path):
         with open(file_path, "r") as f:
             data = json.load(f)
-            TEMPLES_DB = [Temple(**item) for item in data]
+            # The bundled directory stores the temple organization ID as "id".
+            TEMPLES_DB = [
+                Temple(**{"orgId": str(item["id"]), **item}) for item in data
+            ]
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
@@ -30,10 +31,11 @@ async def lifespan(app: FastAPI):
     cookies = {"session_id": os.getenv("TEMPLE_SESSION_ID", "dummy_cookie")}
     global CLIENT
     CLIENT = TempleClient(session_cookies=cookies)
-    yield
-    # Shutdown
-    if CLIENT:
+    try:
+        yield
+    finally:
         await CLIENT.close()
+        CLIENT = None
 
 app = FastAPI(lifespan=lifespan)
 
